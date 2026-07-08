@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login</title>
+
+    <link rel="stylesheet" href="login.css">
+
+    <!-- Bootstrap Icons (solo iconos) -->
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+
+<body>
+    <div class="contenedor">
+        <!-- IZQUIERDA -->
+
+        <div class="izquierda">
+            <div class="logo">
+                <img src="../img/pesas.png" class="logo-gym" alt="Pesa">
+                <h1>
+                    SISTEMA DE<br>
+                    GESTIÓN GYM
+                </h1>
+            </div>
+        </div>
+
+        <!-- DERECHA -->
+
+        <div class="derecha">
+            <div class="login">
+                <i class="bi bi-person-fill usuario"></i>
+                <h3>Bienvenido</h3>
+                <h1>Inicia Sesión</h1>
+
+                <form id="formLogin">
+                    <div class="campo">
+                        <i class="bi bi-envelope-fill"></i>
+
+                        <input type="text" id="correo" placeholder="Correo">
+                    </div>
+
+                    <div class="campo">
+                        <i class="bi bi-lock-fill"></i>
+
+                        <input type="password" id="password"placeholder="Contraseña">
+                        <i class="bi bi-eye-fill ojo"></i>
+
+                    </div>
+                    <button type="submit"> Iniciar sesión</button>
+                </form>
+            </div>
+        </div>
+    </div>
+<script type="module" src="login.js"></script>
+</body>
+</html>

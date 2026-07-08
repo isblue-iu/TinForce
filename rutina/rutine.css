@@ -1,0 +1,108 @@
+.modalRutina{
+
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.45);
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+
+}
+
+.contenidoModal{
+
+    background:white;
+    width:900px;
+    max-width:95%;
+    border-radius:18px;
+    padding:35px 40px;
+    position:relative;
+
+}
+
+.cerrarModal{
+
+    position:absolute;
+    top:20px;
+    right:20px;
+    width:45px;
+    height:45px;
+    border:none;
+    background:black;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:22px;
+
+}
+
+.contenidoModal h1{
+
+    font-size:48px;
+    margin-bottom:35px;
+
+}
+
+.grupo{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:28px;
+
+}
+
+.campo{
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+.campo label{
+
+    font-size:18px;
+    font-weight:700;
+    margin-bottom:10px;
+
+}
+
+.campo input,
+.campo select{
+
+    height:58px;
+    border:2px solid #D9D9D9;
+    border-radius:14px;
+    padding:0 18px;
+    font-size:18px;
+    outline:none;
+
+}
+
+.campo input:focus,
+.campo select:focus{
+
+    border-color:#1BA7F2;
+
+}
+
+.btnRegistrarRutina{
+
+    width:100%;
+    margin-top:40px;
+    height:60px;
+    border:none;
+    border-radius:14px;
+    background:#FF7A00;
+    color:white;
+    font-size:22px;
+    font-weight:bold;
+    cursor:pointer;
+
+}
+
+.btnRegistrarRutina:hover{
+
+    background:#eb7000;
+
+}

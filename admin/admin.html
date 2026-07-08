@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Administración</title>
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="../rutina/rutine.css">
+
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+
+<body>
+
+    <header class="barra">
+
+        <div class="logo">
+            <i class="bi bi-shield-fill"></i>
+            <h2>TinForce</h2>
+        </div>
+
+        <div class="perfil">
+            <i class="bi bi-person-circle usuario"></i>
+
+            <i class="bi bi-caret-down-fill flecha"
+            id="flechaPerfil"></i>
+
+            <div class="menu-admin"
+                id="menuAdmin">
+
+                <button id="btnSalir">Salir </button>
+
+            </div>
+        </div>
+
+    </header>
+
+
+    <main class="contenido">
+
+        <div class="acciones">
+
+            <div class="buscador">
+                <i class="bi bi-search"></i>
+                <input type="text"id="buscarCliente" placeholder="Buscar cliente">
+            </div>
+
+        <button class="btnAgregar" title="agregar" onclick="location.href='../clientes/registrar.html'">
+            <i class="bi bi-plus-lg"></i>
+        </button>
+
+        </div>
+
+
+        <section class="listaClientes">
+
+        <table class="tablaClientes">
+
+            <thead>
+
+                <tr>
+                    <th>ID</th>
+                    <th>Foto</th>
+                    <th>Nombre Completo</th>
+                    <th>Estado del Plan</th>
+                    <th>Sexo</th>
+                    <th>Rutina</th>
+                    <th>Descripción</th>
+                    <th>Eliminar</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="tablaClientes"></tbody>
+        </table>
+
+    </section>
+
+    </main>
+
+        <!--Rutina -->
+
+        <div class="modalRutina" id="modalRutina">
+
+            <div class="contenidoModal">
+
+                <button class="cerrarModal" id="cerrarModal" title="cerrar">
+                    <i class="bi bi-x-lg"></i>
+                </button>
+
+                <h1>Mi Rutina</h1>
+
+                <form id="formRutina">
+
+                    <div class="grupo">
+
+                        <div class="campo">
+
+                            <label>Ingresa tu peso en kg</label>
+                            <input type="number"id="peso"step="0.1" placeholder="Peso" required>
+                        </div>
+
+                        <div class="campo">
+
+                            <label>Ingresa tu altura en cm</label>
+                            <input type="number"id="altura"step="0.1" placeholder="Altura" required>
+
+                        </div>
+
+                        <div class="campo">
+
+                            <label>Objetivo Principal</label>
+
+                            <select id="objetivo" title="Objetivo">
+                                <option>Aumento de masa muscular</option>
+                                <option>Pérdida de peso</option>
+                                <option>Tonificación</option>
+                                <option>Resistencia</option>
+                            </select>
+
+                        </div>
+
+                        <div class="campo">
+
+                            <label>Nivel de Experiencia</label>
+
+                            <select id="nivel" title="Nivel">
+                                <option>Principiante</option>
+                                <option>Intermedio</option>
+                                <option>Avanzado</option>
+                            </select>
+
+                        </div>
+
+                        <div class="campo">
+
+                            <label>Disponibilidad</label>
+
+                            <select id="disponibilidad" title="Disponibilidad">
+                                <option>3 días por semana</option>
+                                <option>4 días por semana</option>
+                                <option>5 días por semana</option>
+                                <option>6 días por semana</option>
+                            </select>
+                        </div>
+
+                        <div class="campo">
+
+                            <label>Duración</label>
+
+                            <select id="duracion" title="Duración">
+                                <option>30 minutos</option>
+                                <option>45 minutos</option>
+                                <option>60 minutos</option>
+                                <option>90 minutos</option>
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                    <button class="btnRegistrarRutina"type="submit">
+                        Registrar Rutina
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    <script type="module" src="admin.js"></script>
+    <script type="module" src="../rutina/rutine.js"></script>
+
+</body>
+
+</html>
